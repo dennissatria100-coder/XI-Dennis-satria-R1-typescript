@@ -9,3 +9,26 @@
  * 
  * display the student data using console.log.
  */
+
+const student1: { studentID: string; fullName: string; age: number; isActive: boolean } = {
+    studentID: "ST2026045",
+    fullName: "Nadia Putri",
+    age: 17,
+    isActive: true,
+};
+const student2: { studentID: string; fullName: string; age: number; isActive: boolean } = {
+    studentID: "ST2026046",
+    fullName: "Rizky Pratama",
+    age: 18,
+    isActive: true,
+};
+const student3: { studentID: string; fullName: string; age: number; isActive: boolean } = {
+    studentID: "ST2026047",
+    fullName: "Siti Aisyah",
+    age: 17,
+    isActive: false,
+};
+
+console.log("Student 1:", student1);
+console.log("Student 2:", student2);
+console.log("Student 3:", student3);

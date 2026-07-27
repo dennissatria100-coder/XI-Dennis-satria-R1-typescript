@@ -11,3 +11,39 @@
  * 
  * display the registration data using console.log.
  */
+const registration1: { studentID: string; fullName: string; gradeLevel: number; courseID: string; courseTitle: string; instructorName: string; totalLearningHours: number; registrationDate: string; isPaymentCompleted: boolean } = {
+    studentID: "ST2026045",
+    fullName: "Nadia Putri",
+    gradeLevel: 12,
+    courseID: "CS101",
+    courseTitle: "Introduction to Programming",
+    instructorName: "Dr. John Smith",
+    totalLearningHours: 40,
+    registrationDate: "2024-06-01",
+    isPaymentCompleted: true,
+};
+const registration2: { studentID: string; fullName: string; gradeLevel: number; courseID: string; courseTitle: string; instructorName: string; totalLearningHours: number; registrationDate: string; isPaymentCompleted: boolean } = {
+    studentID: "ST2026046",
+    fullName: "Rizky Pratama",
+    gradeLevel: 11,
+    courseID: "CS102",
+    courseTitle: "Data Structures and Algorithms",
+    instructorName: "Prof. Jane Doe",
+    totalLearningHours: 50,
+    registrationDate: "2024-06-02",
+    isPaymentCompleted: false,
+};
+const registration3: { studentID: string; fullName: string; gradeLevel: number; courseID: string; courseTitle: string; instructorName: string; totalLearningHours: number; registrationDate: string; isPaymentCompleted: boolean } = {
+    studentID: "ST2026047",
+    fullName: "Siti Aisyah",
+    gradeLevel: 12,
+    courseID: "CS103",
+    courseTitle: "Web Development",
+    instructorName: "Dr. Michael Johnson",
+    totalLearningHours: 60,
+    registrationDate: "2024-06-03",
+    isPaymentCompleted: true,
+};
+console.log("Registration 1:", registration1);
+console.log("Registration 2:", registration2);
+console.log("Registration 3:", registration3);

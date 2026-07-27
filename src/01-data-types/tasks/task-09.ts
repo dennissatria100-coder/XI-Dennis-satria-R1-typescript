@@ -14,3 +14,13 @@
  * 2. Store the participant data in a single collection.
  * 3. Display the participant data using console.log.
  */
+const participants: { studentID: string; name: string; age: number; hasPaid: boolean }[] = [
+    { studentID: "ST001", name: "Ahmad Fauzi", age: 16, hasPaid: true },
+    { studentID: "ST002", name: "Siti Nurhaliza", age: 17, hasPaid: false },
+    { studentID: "ST003", name: "Budi Santoso", age: 16, hasPaid: true },
+];
+console.log("Participants:", participants);
+console.log("Participant 1:", participants[0]);
+console.log("Participant 2:", participants[1]);
+console.log("Participant 3:", participants[2]);
+console.log("Total Participants:", participants.length);
