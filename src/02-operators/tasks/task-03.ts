@@ -17,3 +17,13 @@
  * - Bonus
  * - Final salary
  */
+
+const gajipokok : number = 50000000;
+const jamlembur : number = 12;
+const tariflembur : number = 50000;
+const bonus : number = 300000;
+
+console.log  ("upah lembur =",jamlembur*tariflembur)
+console.log ("bonus =",bonus )
+console.log ("gaji akhir =",(tariflembur*jamlembur) + gajipokok + bonus)
+      

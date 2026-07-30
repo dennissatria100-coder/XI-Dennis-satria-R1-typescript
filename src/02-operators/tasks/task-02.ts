@@ -14,3 +14,10 @@
  * Task: Store and display the result in a variable named "isEligible"
 
  */
+
+const nilaiakhir: number = 82;
+const kehadiran: number = 94;
+const pembayarankuliah: boolean = true;
+const isEligible: boolean = nilaiakhir >= 75 && kehadiran >= 90 && pembayarankuliah;
+
+console.log  ("apakah mahasiswa tersebut bisa lulus?" ,isEligible);
