@@ -45,3 +45,26 @@ Student Tasks
 - Use nested conditional statements.
 - Display the final registration result.
  */
+
+let studentName: string = "Nadia Putri";
+let isActiveStudent: boolean = true;
+let isTuitionPaid: boolean = true;
+let hasPassedProgrammingFundamentals: boolean = true;
+let hasPassedDatabaseSystems: boolean = true;
+let gpa: number = 3.45;
+let areSeatsAvailable: boolean = false;     
+
+if (isActiveStudent && isTuitionPaid) { // Periksa apakah mahasiswa aktif dan telah membayar biaya kuliah.
+    if (hasPassedProgrammingFundamentals && hasPassedDatabaseSystems && gpa >= 3.20) { // Periksa apakah mahasiswa telah lulus mata kuliah dasar pemrograman, sistem basis data, dan memiliki IPK minimal 3.20.
+        if (areSeatsAvailable) { // Periksa apakah masih ada kursi yang tersedia.   
+            console.log("Registration Successful"); // Tampilkan pesan jika pendaftaran berhasil.
+        } else {
+            console.log("Added to Waiting List"); // Tampilkan pesan jika mahasiswa ditambahkan ke daftar tunggu.
+        }   
+    } else {
+        console.log("Academic Requirements Not Met"); // Tampilkan pesan jika mahasiswa tidak memenuhi persyaratan akademik.
+    }
+
+} else {
+    console.log("Registration Rejected"); // Tampilkan pesan jika mahasiswa tidak aktif atau belum membayar biaya kuliah.
+}

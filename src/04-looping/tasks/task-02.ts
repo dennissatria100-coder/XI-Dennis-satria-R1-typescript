@@ -22,3 +22,10 @@
  *  - Display every parking location.
  *  - Print a blank line after each floor.
  */
+console.log("===  1 ===");
+for (let floor =1; floor <=6; floor++) {
+for (let slot =5; slot <=20; slot++)  {
+console.log(`Floor ${floor} - Slot ${slot}`);
+}
+console.log("");
+}

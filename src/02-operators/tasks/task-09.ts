@@ -34,3 +34,31 @@
  * - Free shipping eligibility
 
  */
+let mechanicalKeyboardPrice: number = 850000;
+let wirelessMousePrice: number = 275000;
+let monitorStandPrice: number = 420000;
+let mechanicalKeyboardQuantity: number = 1;
+let wirelessMouseQuantity: number = 2;
+let monitorStandQuantity: number = 1;
+let voucherValue: number = 100000;
+let isPremiumMember: boolean = true;
+let rewardPointRate: number = 50000;
+let vatRate: number = 0.11;
+
+let productSubtotal: number = (mechanicalKeyboardPrice * mechanicalKeyboardQuantity) + (wirelessMousePrice * wirelessMouseQuantity) + (monitorStandPrice * monitorStandQuantity);
+let membershipDiscount: number = isPremiumMember ? productSubtotal * 0.10 : 0;
+let paymentBeforeVoucher: number = productSubtotal - membershipDiscount;
+let paymentAfterVoucher: number = paymentBeforeVoucher - voucherValue;
+let vat: number = paymentAfterVoucher * vatRate;
+let finalPayment: number = paymentAfterVoucher + vat;
+let rewardPoints: number = Math.floor(paymentAfterVoucher / rewardPointRate);
+let isEligibleForFreeShipping: boolean = isPremiumMember || paymentBeforeVoucher > 1500000;
+
+
+console.log("Product subtotal is =", productSubtotal);
+console.log("Membership discount is =", membershipDiscount);
+console.log("Payment after voucher deduction is =", paymentAfterVoucher);
+console.log("VAT is =", vat);
+console.log("Final payment is =", finalPayment);
+console.log("Reward points earned are =", rewardPoints);
+console.log("Is eligible for free shipping =", isEligibleForFreeShipping);

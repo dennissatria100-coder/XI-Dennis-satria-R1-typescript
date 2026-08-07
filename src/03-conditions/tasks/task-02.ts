@@ -14,3 +14,14 @@
  * 3. Display the evaluation result. If eligible will display "Bonus Approved", 
  * otherwise display "Bonus not approved"
  */
+let employeeName: string = "Dimas Pratama";
+let performanceScore: number = 78;  
+
+if (performanceScore >= 80) { // Periksa apakah skor kinerja memenuhi syarat untuk bonus.
+    console.log("Bonus Approved"); // Tampilkan pesan jika karyawan memenuhi syarat untuk bonus.
+}
+
+else {
+    console.log("Bonus not approved"); // Tampilkan pesan jika karyawan tidak memenuhi syarat untuk bonus.
+}
+

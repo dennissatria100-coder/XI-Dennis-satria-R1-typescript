@@ -23,3 +23,28 @@
  * - Number of passing students
  * - Number of failing students
  */
+
+console.log("===  task 3 ===");
+const scores = [
+  82, 75, 91, 64, 88, 73, 95, 80, 69, 77,
+  84, 92, 58, 79, 86, 71, 90, 67, 83, 76
+];
+const scoreLulus = 75;
+let totalScore = 0;
+let jumlahLulus = 0;
+const totalSiswa = scores.length;
+for (let i = 0; i < totalSiswa; i++) {
+  totalScore += scores[i];
+    if (scores[i] >= scoreLulus) {
+
+    jumlahLulus++;
+  } 
+}
+const jumlahTidakLulus = totalSiswa - jumlahLulus;
+const rataRata = totalScore / totalSiswa;
+
+console.log(`Total Score: ${totalScore}`);
+console.log(`Average Score: ${rataRata}`);
+console.log(`Number of Passing Students: ${jumlahLulus}`);
+console.log(`Number of Failing Students: ${jumlahTidakLulus}`);
+

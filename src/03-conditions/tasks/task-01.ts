@@ -20,3 +20,15 @@
  * will be display "Congratulations! You are eligible to graduate.", 
  * otherwise display "You are not eligible to graduate."
  */
+let nama: string = "Alya Putri";
+let nilaiakhir: number = 82;
+let kehadiran : number = 94;
+let biayalunas: boolean = true;
+
+if (nilaiakhir >= 75 && kehadiran >= 90 && biayalunas) { // Periksa apakah semua persyaratan kelulusan telah terpenuhi.
+    console.log("Congratulations! You are eligible to graduate."); // Tampilkan pesan kelulusan jika semua persyaratan terpenuhi.
+}
+
+else {
+    console.log("You are not eligible to graduate.");// Tampilkan pesan tidak kelulusan jika salah satu persyaratan tidak terpenuhi.
+}

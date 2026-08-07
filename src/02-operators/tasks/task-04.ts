@@ -22,3 +22,25 @@
  *  - Calculate the final payment.
 
  */
+
+const mk : number = 850000;
+const wm : number = 275000;
+const mp : number = 120000;
+const mkq : number = 1;
+const wmq : number = 2;
+const mpq : number = 1;
+const discount : number = 1/10;
+const memberpremium : boolean =true;
+const mendapatdiskon : boolean = true;
+const subtotal : number = (mk*mkq) + (wm*wmq) + (mp*mpq);
+let totalitem : number = 0;
+totalitem += mkq;
+totalitem += wmq;
+totalitem += mpq;
+
+console.log("subtotal belanjaan sam dimas adalah =",subtotal)
+if (subtotal > 1000000 && mendapatdiskon)
+    console.log("total belanjaan sam dimas setelah diskon adalah =",subtotal - (subtotal * discount))  
+    console.log("total item belanjaan sam dimas adalah =",totalitem)
+
+

@@ -36,3 +36,34 @@ Student Tasks
 - Translate every business rule into conditional statements.
 - Display the final machine status.
  */
+
+let isPoweredOn: boolean = true;
+let temperature: number = 95;
+let isHighVibration: boolean = false;
+let productionSpeed: number = 92;
+
+if (!isPoweredOn) { // Periksa apakah mesin dimatikan.
+    console.log("Machine Offline"); // Tampilkan pesan jika mesin dimatikan.
+}
+
+else { // Jika mesin menyala, periksa kondisi operasinya.
+    if (temperature > 90) { // Periksa apakah suhu mesin melebihi 90°C.
+        if (isHighVibration) { // Periksa apakah tingkat getaran tinggi.
+            console.log("Emergency Shutdown"); // Tampilkan pesan jika mesin mengalami getaran tinggi.
+        }
+
+        else {
+            console.log("Cooling Required"); // Tampilkan pesan jika mesin memerlukan pendinginan.
+        }   
+
+    } else { // Jika suhu mesin 90°C atau di bawahnya.
+        if (productionSpeed < 80) { // Periksa apakah kecepatan produksi di bawah 80%.
+            console.log("Performance Warning"); // Tampilkan pesan jika mesin mengalami peringatan kinerja.
+        }
+
+        else {
+            console.log("Machine Operating Normally"); // Tampilkan pesan jika mesin beroperasi normal.
+        }
+
+    }
+}

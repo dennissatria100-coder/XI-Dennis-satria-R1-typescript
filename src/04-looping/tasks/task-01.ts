@@ -15,3 +15,7 @@
  * 3. After the loop finishes, display: "Attendance verification completed"
 
  */
+console.log("=== for loop ===");
+for (let i = 1; i <= 30; i++) {
+  console.log(`Checking attendance for Student: ${i}`);
+}

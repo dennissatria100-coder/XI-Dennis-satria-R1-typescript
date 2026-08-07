@@ -6,7 +6,7 @@
 
 // for loop
 console.log("=== for loop ===");
-for (let i = 1; i <= 5; i++) {
+for (let i = 1; i <= 5; i+=2) {
   console.log(`Count: ${i}`);
 }
 

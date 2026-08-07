@@ -21,3 +21,25 @@ const orders = [
   { id: "ORD005", paid: false, stockAvailable: false },
   { id: "ORD006", paid: true, stockAvailable: true }
 ];
+
+const totalOrders = orders.length;
+let readyToShipCount = 0;
+let unpaidCount = 0;
+let waitingForStockCount = 0;
+const readyToShipOrders: string[] = [];
+
+for (let i = 0; i < totalOrders; i++) {
+  if (orders[i].paid && orders[i].stockAvailable) {
+    readyToShipCount++;
+
+    readyToShipOrders.push(orders[i].id);
+  } else {
+    if (!orders[i].paid) {
+      unpaidCount++;
+    } 
+
+    if (!orders[i].stockAvailable) {
+      waitingForStockCount++;
+    }
+  }
+}

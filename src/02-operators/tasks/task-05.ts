@@ -33,3 +33,27 @@
  * - Calculate the remaining scholarship budget.
  * - Display whether the student is accepted.
  */
+let namasiswa: string = "Alya Putri";
+let gpa : number = 3.89;
+let pendapatankeluarga : number = 4200000;
+let jumlahlomba : number = 4;
+let memilikicatatandisiplin : boolean = false;
+let dokumenlengkap : boolean = true;
+
+let persyaratan : number = (gpa >= 3.75 && pendapatankeluarga <= 5000000 && jumlahlomba >=3 
+    && memilikicatatandisiplin && dokumenlengkap) ? 12000000  :0;
+let sisaanggaran : number = 500000000 - persyaratan;
+
+console.log("apakah  alya putri diterima sebagai penerima beasiswa =",persyaratan > 0)
+console.log("sisa anggaran beasiswa  alya putri adalah =",sisaanggaran)
+console.log("jumlah beasiswa yang diterima  alya putri adalah =",persyaratan)
+console.log("gpa  alya putri adalah =",gpa)
+console.log("pendapatan keluarga  alya putri adalah =",pendapatankeluarga)
+console.log("jumlah lomba yang diikuti  alya putri adalah =",jumlahlomba)
+console.log("apakah  alya putri memiliki catatan disiplin =",memilikicatatandisiplin)
+console.log("apakah  alya putri memiliki dokumen lengkap =",dokumenlengkap)
+console.log("nama siswa yang mendaftar beasiswa adalah =",namasiswa)
+console.log("apakah  alya putri diterima sebagai penerima beasiswa =",persyaratan > 0)
+
+
+

@@ -30,3 +30,19 @@
  * 2. Implement both screening stages.
  * 3. Display the loan decision.
  */
+let applicant: string = "Andi Wijaya";
+let monthlyIncome: number = 10000000;
+let creditScore: number = 725;
+let existingDebt: number = 2500000;
+let isPermanentEmployee: boolean = true;
+
+if (monthlyIncome >= 8000000 && creditScore >= 700) { // Periksa apakah pemohon lulus penyaringan pertama.
+    if (existingDebt <= 0.3 * monthlyIncome && isPermanentEmployee) { // Periksa apakah pemohon lulus penyaringan kedua.
+        console.log("Loan Approved"); // Tampilkan pesan jika pemohon memenuhi syarat untuk pinjaman.
+    } else {
+        console.log("Manual Review"); // Tampilkan pesan jika pemohon lulus penyaringan pertama tetapi gagal penyaringan kedua.
+    }
+
+} else {
+    console.log("Loan Rejected"); // Tampilkan pesan jika pemohon gagal penyaringan pertama.
+}

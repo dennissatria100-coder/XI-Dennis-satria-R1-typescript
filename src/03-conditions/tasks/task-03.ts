@@ -18,3 +18,14 @@
  * 2. Implement the business rules using if...else if...else.
  * 3. Display the recommended package.
  */
+let customerName: string = "Raka Saputra";
+let monthlyUsage: number = 124;
+let recommendedPackage: string;     
+
+if (monthlyUsage < 50) { // Periksa apakah penggunaan bulanan kurang dari 50 GB.
+    recommendedPackage = "Basic"; // Tetapkan paket yang direkomendasikan sebagai "Basic".
+}   
+
+else if (monthlyUsage >= 50 && monthlyUsage <= 150) { // Periksa apakah penggunaan bulanan antara 50 GB dan 150 GB.
+    recommendedPackage = "Standard"; // Tetapkan paket yang direkomendasikan sebagai "Standard".
+}

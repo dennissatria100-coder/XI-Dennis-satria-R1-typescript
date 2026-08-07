@@ -24,3 +24,33 @@ const scores = [
     67, 79, 94, 83, 71,
     96, 65, 87, 74, 90
 ];
+
+const totalStudents = scores.length;
+let totalScore = 0;
+let goldMedalWinners = 0;
+let silverMedalWinners = 0;
+let bronzeMedalWinners = 0;
+let noMedalStudents = 0;
+
+for (let i = 0; i < totalStudents; i++) {
+    totalScore += scores[i];
+    if (scores[i] >= 95) {
+        goldMedalWinners++;
+    } else if (scores[i] >= 85) {
+        silverMedalWinners++;
+    }
+    else if (scores[i] >= 75) {
+        bronzeMedalWinners++;
+    }
+    else {
+        noMedalStudents++;
+    }
+
+}
+const averageScore = totalScore / totalStudents;
+
+console.log(`Number of Gold Medal Winners: ${goldMedalWinners}`);
+console.log(`Number of Silver Medal Winners: ${silverMedalWinners}`);
+console.log(`Number of Bronze Medal Winners: ${bronzeMedalWinners}`);
+console.log(`Number of Students Without Medals: ${noMedalStudents}`);
+console.log(`Average Competition Score: ${averageScore}`);

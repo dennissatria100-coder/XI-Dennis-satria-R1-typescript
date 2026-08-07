@@ -23,3 +23,28 @@
  * 2. Implement the hospital workflow using conditional statements.
  * 3. Display the patient's destination.
  */
+let patientName: string = "Siti Rahma";
+let isCriticalCondition: boolean = false;
+let hasAppointment: boolean = true;
+let age: number = 67;
+let hasInsurance: boolean = true;
+
+if (isCriticalCondition) { // Periksa apakah kondisi pasien kritis.
+    console.log("Patient assigned to Emergency Room."); // Tampilkan pesan jika pasien dikirim ke ruang gawat darurat.
+}
+
+else if (hasAppointment) { // Periksa apakah pasien memiliki janji temu.
+    if (age >= 60) { // Periksa apakah pasien berusia 60 tahun atau lebih.
+        console.log("Patient assigned to Priority Queue."); // Tampilkan pesan jika pasien lansia dikirim ke antrean prioritas.
+    } else {
+        console.log("Patient assigned to Regular Queue."); // Tampilkan pesan jika pasien non-lansia dikirim ke antrean reguler.
+    }
+
+} else { // Jika pasien tidak memiliki janji temu.
+    if (hasInsurance) { // Periksa apakah pasien memiliki asuransi kesehatan.
+        console.log("Patient assigned to Insurance Registration Counter."); // Tampilkan pesan jika pasien dengan asuransi dikirim ke loket pendaftaran asuransi.
+    } else {
+        console.log("Patient assigned to General Registration Counter."); // Tampilkan pesan jika pasien tanpa asuransi dikirim ke loket pendaftaran umum.
+    }    
+
+}
