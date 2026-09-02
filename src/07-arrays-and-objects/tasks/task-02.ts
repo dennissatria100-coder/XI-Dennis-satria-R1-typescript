@@ -8,6 +8,8 @@
  * 5. Sort available products from most expensive → cheapest.
  */
 
+/**
+ */
 const products = [
     {
         id: 1,
@@ -45,3 +47,47 @@ const products = [
         stock: 3,
     },
 ];
+
+
+// 1. Menampilkan produk yang masih tersedia
+// Produk tersedia jika stock lebih dari 0
+const availableProducts = products.filter(product => product.stock > 0);
+
+console.log("Produk Tersedia:");
+console.log(availableProducts);
+
+
+// 2. Menampilkan produk yang masih tersedia
+// Bagian ini sama seperti tugas nomor 1
+const productsInStock = products.filter(product => product.stock > 0);
+
+console.log("Produk Dalam Stok:");
+console.log(productsInStock);
+
+
+// 3. Mengambil nama produk saja menggunakan map()
+const productNames = products.map(product => product.name);
+
+console.log("Nama Produk:");
+console.log(productNames);
+
+
+// 4. Menghitung total nilai semua produk yang ada di stok
+// Harga dikalikan jumlah stok
+const totalValue = productsInStock.reduce(
+    (total, product) => total + (product.price * product.stock),
+    0
+);
+
+console.log("Total Nilai Produk Dalam Stok:");
+console.log(totalValue);
+
+
+// 5. Mengurutkan produk tersedia dari harga paling mahal
+// ke harga paling murah
+const sortedProducts = productsInStock.sort(
+    (a, b) => b.price - a.price
+);
+
+console.log("Produk Dari Termahal ke Termurah:");
+console.log(sortedProducts);

@@ -18,3 +18,19 @@ const prices = [
     420000,
     125000
 ];
+
+
+
+function calculateTotalPrice(prices: number[]): number {
+  let total: number = 0;
+
+  for (let price of prices) {
+    total += price;
+  }
+
+  return total;
+}
+
+
+const totalPrice = calculateTotalPrice(prices);
+console.log("Total Purchase Amount:", totalPrice);

@@ -46,3 +46,52 @@ const transactions = [
  *   - Pending transactions → 1%
  *   - Cancelled transactions → 0%
  */
+/**
+ * Data transaksi perusahaan
+ */
+
+// Mengambil nama customer saja dari data transaksi
+const customerNames = transactions.map(transaction => transaction.customer);
+
+console.log("Customer Names:");
+console.log(customerNames);
+
+
+// Menentukan kategori transaksi berdasarkan jumlah uang
+const transactionCategories = transactions.map(transaction => {
+
+    let category: string;
+
+    if (transaction.amount >= 2000000) {
+        category = "HIGH VALUE";
+    } else if (transaction.amount >= 1000000) {
+        category = "MEDIUM VALUE";
+    } else {
+        category = "LOW VALUE";
+    }
+
+    return category;
+});
+
+console.log("Transaction Categories:");
+console.log(transactionCategories);
+
+
+// Menghitung biaya platform berdasarkan status transaksi
+const platformFees = transactions.map(transaction => {
+
+    let fee: number;
+
+    if (transaction.status === "paid") {
+        fee = transaction.amount * 0.02; // 2%
+    } else if (transaction.status === "pending") {
+        fee = transaction.amount * 0.01; // 1%
+    } else {
+        fee = 0; // Cancelled = 0%
+    }
+
+    return fee;
+});
+
+console.log("Platform Fees:");
+console.log(platformFees);

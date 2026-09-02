@@ -22,3 +22,35 @@ const students = [
   { name: "Deni", score: 74 },
   { name: "Eka", score: 55 },
 ];
+// 1. Mengambil nama siswa saja menggunakan map()
+const studentNames = students.map(student => student.name);
+
+console.log("Nama Siswa:");
+console.log(studentNames);
+
+
+// 2. Mengambil siswa yang lulus menggunakan filter()
+// Syarat lulus adalah nilai >= 70
+const passedStudents = students.filter(student => student.score >= 70);
+
+console.log("Siswa yang Lulus:");
+console.log(passedStudents);
+
+
+// 3. Mencari siswa bernama "Citra" menggunakan find()
+const citra = students.find(student => student.name === "Citra");
+
+console.log("Data Citra:");
+console.log(citra);
+
+
+// 4. Menghitung rata-rata nilai menggunakan reduce()
+const totalScore = students.reduce(
+  (total, student) => total + student.score,
+  0
+);
+
+const averageScore = totalScore / students.length;
+
+console.log("Rata-rata Nilai:");
+console.log(averageScore);

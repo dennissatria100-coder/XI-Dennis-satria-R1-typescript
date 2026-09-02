@@ -51,35 +51,62 @@ const orders: Order[] = [
  * 
  */
 
-type SHIPPING_CATEGORY = "FREE SHIPPING" | "STANDARD SHIPPING" | "ECONOMY SHIPPING"
-type ORDER_STATUS = "PAID" | "UNPAID"
-type PaymentStatusOrder = Order & { status: ORDER_STATUS }
-type ShippingCategoryOrder = Order & { shippingStatus: SHIPPING_CATEGORY }
 
-function getPaymentStatus(selectedOrder: Order): PaymentStatusOrder {
-    // implement to determine payment status order
-    // this function return order data within status or order
-    return;
+
+// Function untuk memproses semua order menggunakan callback
+function processOrders(
+    orders: Order[],
+    callback: (order: Order) => void
+): void {
+
+    // Melakukan perulangan untuk setiap order
+    for (let i = 0; i < orders.length; i++) {
+
+        // Mengirim data order ke callback
+        callback(orders[i]);
+    }
 }
 
 
-function getShippingCategory(selectedOrder: Order): ShippingCategoryOrder {
-    // implement to determine shipping category of order
-    // this function return order data within shipping cateogory
-    return;
+// Function untuk menampilkan status pembayaran
+function showPaymentStatus(order: Order): void {
+
+    // Jika paid bernilai true, maka statusnya PAID
+    if (order.paid === true) {
+        console.log(`${order.id} → PAID`);
+    } else {
+        // Jika paid bernilai false, maka statusnya UNPAID
+        console.log(`${order.id} → UNPAID`);
+    }
 }
 
-function processOrder<T>(
-    arr: Order[],
-    callback: (order: Order) => T): T[] {
-    // implement for callback
-    return;
+
+// Function untuk menentukan kategori pengiriman
+function showShippingCategory(order: Order): void {
+
+    // Jika total 1.500.000 atau lebih
+    // maka mendapatkan gratis ongkir
+    if (order.total >= 1500000) {
+        console.log(`${order.id} → FREE SHIPPING`);
+
+    // Jika total 500.000 atau lebih
+    // maka menggunakan pengiriman standar
+    } else if (order.total >= 500000) {
+        console.log(`${order.id} → STANDARD SHIPPING`);
+
+    // Jika total kurang dari 500.000
+    // maka menggunakan pengiriman ekonomi
+    } else {
+        console.log(`${order.id} → ECONOMY SHIPPING`);
+    }
 }
 
-const orderWithPaymentStatus = processOrder(orders, getPaymentStatus)
-const orderWithShippingCategory = processOrder(orders, getShippingCategory)
 
-console.log(`====== ORDER WITH PAYMENT STATUS ======`);
-console.log({ orders: orderWithPaymentStatus })
-console.log(`====== ORDER WITH SHIPPING CATEGORY ======`);
-console.log({ orders: orderWithShippingCategory })
+// Memproses order untuk menampilkan status pembayaran
+processOrders(orders, showPaymentStatus);
+
+console.log("");
+
+
+// Memproses order untuk menentukan kategori pengiriman
+processOrders(orders, showShippingCategory);

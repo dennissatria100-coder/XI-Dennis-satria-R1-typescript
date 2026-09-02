@@ -25,22 +25,45 @@ const scores = [85, 72, 91, 64, 88];
  * function that receives the processing logic as a callback.
  */
 
+// Function untuk memproses semua nilai menggunakan callback
 function processScores(
     scores: number[],
     callback: (score: number) => void
 ): void {
-    // implementation
+
+    // Mengulang semua nilai yang ada di dalam array
+    for (let i = 0; i < scores.length; i++) {
+
+        // Menjalankan callback untuk setiap nilai
+        callback(scores[i]);
+    }
 }
 
-function printScore(score: number) {
-    // implementation
+// Function untuk menampilkan nilai siswa
+function printScore(score: number): void {
+    console.log(`Score: ${score}`);
 }
 
-function showGrade(score: number) {
-    // implementation
+// Function untuk menentukan grade berdasarkan nilai
+function showGrade(score: number): void {
+
+    let grade: string;
+
+    if (score >= 90) {
+        grade = "A";
+    } else if (score >= 80) {
+        grade = "B";
+    } else if (score >= 70) {
+        grade = "C";
+    } else {
+        grade = "D";
+    }
+
+    console.log(`Score: ${score}, Grade: ${grade}`);
 }
 
+// Memproses nilai dengan callback printScore
+processScores(scores, printScore);
 
-// implementation of callback function
-processScores(scores, printScore)
-processScores(scores, showGrade)
+// Memproses nilai dengan callback showGrade
+processScores(scores, showGrade);

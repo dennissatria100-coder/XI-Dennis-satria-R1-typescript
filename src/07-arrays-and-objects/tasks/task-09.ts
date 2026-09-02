@@ -7,6 +7,8 @@
  * 4. Calculate the total of likes!
  */
 
+/**
+ */
 const posts = [
   {
     author: "Andi",
@@ -33,3 +35,46 @@ const posts = [
     likes: 300,
   },
 ];
+
+
+// 1. Mencari post yang mengandung hashtag "typescript"
+const typescriptPost = posts.filter(post =>
+  post.hashtags.includes("typescript")
+);
+
+console.log("1. Post containing typescript:");
+console.log(typescriptPost);
+
+
+// 2. Mencari post yang mengandung hashtag "nestjs"
+const nestjsPost = posts.filter(post =>
+  post.hashtags.includes("nestjs")
+);
+
+console.log("\n2. Post containing nestjs:");
+console.log(nestjsPost);
+
+
+// 3. Mencari post dengan jumlah likes paling tinggi
+const highestLikesPost = posts.reduce(
+  (highest, post) => {
+    if (post.likes > highest.likes) {
+      return post;
+    }
+
+    return highest;
+  }
+);
+
+console.log("\n3. Post with highest likes:");
+console.log(highestLikesPost);
+
+
+// 4. Menghitung total seluruh likes
+const totalLikes = posts.reduce(
+  (total, post) => total + post.likes,
+  0
+);
+
+console.log("\n4. Total likes:");
+console.log(totalLikes);
