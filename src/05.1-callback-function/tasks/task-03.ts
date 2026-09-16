@@ -9,18 +9,18 @@ const products = [
 ];
 
 /**
- * The warehouse system needs to perform different operations on the same product list.
- * 1. Operation for display product
- * Keyboard - Rp850000
- * Mouse - Rp275000
- * Monitor - Rp2200000
- * Headset - Rp650000
- * 
- * 2. Display expensive products - Only products with a price above Rp1,000,000 should be displayed.
- * 3. Display products that cost more than Rp500,000 and show a 10% discount price.
- * 
- * Instead of creating a separate loop for every operation, the developer creates a reusable processing function.
- */
+* Sistem gudang perlu melakukan berbagai operasi pada daftar produk yang sama. 
+* 1. Operasi untuk menampilkan produk
+* Keyboard - Rp850.000
+* Mouse - Rp275.000
+* Monitor - Rp2.200.000
+* Headset - Rp650.000
+*
+* 2. Menampilkan produk mahal - Hanya produk dengan harga di atas Rp1.000.000 yang ditampilkan. 
+* 3. Menampilkan produk dengan harga lebih dari Rp500.000 serta menampilkan harga setelah diskon 10%. 
+*
+* Alih-alih membuat perulangan terpisah untuk setiap operasi, pengembang membuat fungsi pemrosesan yang dapat digunakan kembali. 
+*/
 // Data produk yang tersedia di toko
 
 // Function untuk memproses semua produk menggunakan callback

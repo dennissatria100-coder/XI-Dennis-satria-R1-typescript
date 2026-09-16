@@ -4,26 +4,26 @@
 const scores = [85, 72, 91, 64, 88];
 
 /**
- * The teacher wants to process the scores in different ways.
- * One report should simply display each score:
- * 
- * Score: 85
- * Score: 72
- * Score: 91
- * ...
- * 
- * Second report should determine whether each student passed.
- * Third report should determine grade of score with rules below.
- * | Score | Grade |
- * | ----- | ----- |
- * | ≥ 90  | A     |
- * | ≥ 80  | B     |
- * | ≥ 70  | C     |
- * | < 70  | D     |
+ * Guru ingin mengolah nilai-nilai tersebut dengan cara yang berbeda-beda. 
+* Laporan pertama cukup menampilkan setiap nilai:
+*
+* Nilai: 85
+* Nilai: 72
+* Nilai: 91
+* ...
+*
+* Laporan kedua harus menentukan apakah setiap siswa lulus. 
+* Laporan ketiga harus menentukan peringkat (grade) nilai berdasarkan aturan berikut. 
+* | Nilai | Peringkat | 
+* | ----- | --------- | 
+* | ≥ 90  | A         | 
+* | ≥ 80  | B         | 
+* | ≥ 70  | C         | 
+* | < 70  | D         |
 
- * Instead of creating different looping functions, create one reusable 
- * function that receives the processing logic as a callback.
- */
+ *Alih-alih membuat berbagai fungsi perulangan, buatlah satu fungsi yang dapat digunakan kembali
+* yang menerima logika pemrosesan sebagai callback. 
+*/                
 
 // Function untuk memproses semua nilai menggunakan callback
 function processScores(

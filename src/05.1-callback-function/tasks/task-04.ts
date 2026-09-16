@@ -3,23 +3,23 @@
  */
 const scores = [92, 68, 84, 73, 95, 61, 88];
 /**
- * The LMS needs to perform different analyses:
- * 1. Determine whether each student passed. Passing grade is 70.
- * 2. Convert each score into a grade.
- * | Score | Grade |
- * | ----- | ----- |
- * | ≥ 90  | A     |
- * | ≥ 80  | B     |
- * | ≥ 70  | C     |
- * | < 70  | D     |
- * 
- * 3. Calculate a score after adding 5 bonus points.
- * 4. Determine whether the score is considered excellent. 
- * Score with more than 90 will be "Excellent", otherwise "Reguler".
- * 
- * 
- * Instead of creating four separate loops, create a reusable function that receives a callback responsible for transforming a score.
- */
+ * LMS perlu melakukan berbagai analisis:
+* 1. Menentukan apakah setiap siswa lulus. Nilai kelulusan adalah 70.
+* 2. Mengonversi setiap nilai menjadi predikat. 
+* | Nilai | Predikat | 
+* | ----- | -------- | 
+* | ≥ 90  | A        | 
+* | ≥ 80  | B        | 
+* | ≥ 70  | C        | 
+* | < 70  | D        | 
+*
+* 3. Menghitung nilai setelah menambahkan 5 poin bonus. 
+* 4. Menentukan apakah nilai tersebut dikategorikan sebagai "Excellent" (istimewa). 
+* Nilai di atas 90 akan dikategorikan sebagai "Excellent", sedangkan sisanya "Reguler". 
+*
+*
+* Alih-alih membuat empat perulangan (loop) terpisah, buatlah fungsi yang dapat digunakan kembali (reusable) yang menerima *callback* untuk melakukan transformasi nilai. 
+*/
 
 // Function untuk memproses semua nilai menggunakan callback
 function processScores(

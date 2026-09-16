@@ -1,26 +1,26 @@
 /**
- * A company has employee salary data below.
- * The HR department wants to process the same employee data using different rules.
- * For example:
- * - Calculate final salary.
- * - Determine bonus eligibility.
- * - Generate employee performance status.
- * 
- * Bonus rules:
- * - Performance ≥ 90 → 15% of salary and status is "Exceeds Expectations"
- * - Performance ≥ 80 → 10% of salary and status is "Meets Expectations"
- * - Performance ≥ 70 → 5% of salary and status is "Needs Improvement"
- * - Below 70 → no bonus and status is "Unsatisfactory"
- * 
- * TASK:
- * Create a reusable function that accepts:
- * - employee array
- * - callback function
- * 
- * The callback should determine what operation is performed on each employee.
- * Students should create at least three callbacks below.
- * The processing function should not contain the HR business rules.
- */
+ *Sebuah perusahaan memiliki data gaji karyawan seperti di bawah ini. 
+* Departemen HR ingin memproses data karyawan yang sama menggunakan aturan yang berbeda. 
+* Contohnya:
+* - Menghitung gaji akhir. 
+* - Menentukan kelayakan mendapatkan bonus. 
+* - Menghasilkan status kinerja karyawan. 
+*
+* Aturan bonus:
+* - Kinerja ≥ 90 → 15% dari gaji dan status "Melampaui Ekspektasi"
+* - Kinerja ≥ 80 → 10% dari gaji dan status "Memenuhi Ekspektasi"
+* - Kinerja ≥ 70 → 5% dari gaji dan status "Perlu Peningkatan"
+* - Di bawah 70 → tidak ada bonus dan status "Tidak Memuaskan"
+*
+* TUGAS:
+* Buatlah fungsi yang dapat digunakan kembali (reusable) yang menerima:
+* - array karyawan
+* - fungsi callback
+*
+* Callback tersebut harus menentukan operasi apa yang dilakukan terhadap setiap karyawan. 
+* Siswa harus membuat setidaknya tiga callback di bawah ini. 
+* Fungsi pemroses tidak boleh memuat aturan bisnis HR tersebut. 
+*/
 // Membuat type Employee untuk menentukan data setiap karyawan
 type Employee = {
     name: string

@@ -35,16 +35,16 @@ const transactions = [
     }
 ];
 
-/** TASKS:
- * - Extract customer's name only in array
- * - Determine Transaction Category with rules below:
- *   - ≥ Rp2,000,000 → HIGH VALUE
- *   - ≥ Rp1,000,000 → MEDIUM VALUE
- *   - < Rp1,000,000 → LOW VALUE
- * - Calculate platform fee:
- *   - Paid transactions → 2%
- *   - Pending transactions → 1%
- *   - Cancelled transactions → 0%
+/** TUGAS:
+* - Ekstrak hanya nama pelanggan ke dalam array
+* - Tentukan Kategori Transaksi berdasarkan aturan berikut:
+*   - ≥ Rp2.000.000 → HIGH VALUE
+*   - ≥ Rp1.000.000 → MEDIUM VALUE
+*   - < Rp1.000.000 → LOW VALUE
+* - Hitung biaya platform:
+*   - Transaksi yang dibayar → 2%
+*   - Transaksi tertunda (pending) → 1%
+*   - Transaksi dibatalkan → 0%
  */
 /**
  * Data transaksi perusahaan

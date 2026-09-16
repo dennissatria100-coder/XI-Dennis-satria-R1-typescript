@@ -5,7 +5,7 @@
  * 2. Get students that pass (> 70)
  * 3. Find student who reach highest score 
  * 4. Calculate class's average score
- */
+ */    
 const students = [
     {
         id: 1,

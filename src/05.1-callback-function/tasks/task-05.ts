@@ -36,17 +36,17 @@ const orders: Order[] = [
 ];
 
 /**
- * The order management system needs to process orders differently depending on the operation.
- * 1. Operation for status payment.
- * ORD001 → PAID
- * ORD002 → UNPAID
- * ...
- * 
- * 2. Determine Shipping Category.
- * Business rules:
- * - Total ≥ Rp1,500,000 → FREE SHIPPING
- * - Total ≥ Rp500,000 → STANDARD SHIPPING
- * - Otherwise → ECONOMY SHIPPING
+ * Sistem manajemen pesanan perlu memproses pesanan dengan cara yang berbeda bergantung pada operasinya. 
+* 1. Operasi untuk status pembayaran. 
+* ORD001 → PAID (LUNAS)
+* ORD002 → UNPAID (BELUM DIBAYAR)
+* ...
+*
+* 2. Menentukan Kategori Pengiriman. 
+* Aturan bisnis:
+* - Total ≥ Rp1.500.000 → PENGIRIMAN GRATIS
+* - Total ≥ Rp500.000 → PENGIRIMAN STANDAR
+* - Selain itu → PENGIRIMAN EKONOMI
  * 
  * 
  */

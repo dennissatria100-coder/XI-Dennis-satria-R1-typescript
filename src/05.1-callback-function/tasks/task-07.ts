@@ -1,30 +1,29 @@
-/**
- * An LMS stores student performance data below.
- * The school wants to analyze students using different criteria.
- * A student is considered academically successful if:
- * - Score ≥ 75
- * - Attendance ≥ 90%
- * 
- * 
- * The teacher wants to generate:
- *  - Pass/fail status.
- *  - Academic performance category.
- *  - Attendance status.
- *  - Final recommendation.
- * 
- * Recommendation Rules:
- * ----------------------------------------------------------------|
- * | Condition                      | Recommendation               |
- * | ------------------------------ | ---------------------------- |
- * | Score ≥ 90 AND attendance ≥ 90 | Excellent                    |
- * | Score ≥ 75 AND attendance ≥ 90 | Good                         |
- * | Score ≥ 75 BUT attendance < 90 | Improve Attendance           |
- * | Score < 75                     | Improve Academic Performance |
- * ----------------------------------------------------------------|
- * 
- * Challenge:
- * - processStudents() should know nothing about these rules.
- * - It should only process the students and execute the callback.
+/*** LMS menyimpan data kinerja siswa seperti di bawah ini. 
+* Sekolah ingin menganalisis siswa menggunakan berbagai kriteria. 
+* Seorang siswa dianggap berhasil secara akademis jika:
+* - Nilai ≥ 75
+* - Kehadiran ≥ 90%
+*
+*
+* Guru ingin menghasilkan:
+*  - Status lulus/tidak lulus. 
+*  - Kategori kinerja akademik. 
+*  - Status kehadiran. 
+*  - Rekomendasi akhir. 
+*
+* Aturan Rekomendasi:
+* ----------------------------------------------------------------| 
+* | Kondisi                        | Rekomendasi                  | 
+* | ------------------------------ | ---------------------------- | 
+* | Nilai ≥ 90 DAN kehadiran ≥ 90  | Sangat Baik                  | 
+* | Nilai ≥ 75 DAN kehadiran ≥ 90  | Baik                         | 
+* | Nilai ≥ 75 TAPI kehadiran < 90 | Tingkatkan Kehadiran         | 
+* | Nilai < 75                     | Tingkatkan Kinerja Akademik  | 
+* ----------------------------------------------------------------| 
+*
+* Tantangan:
+* - processStudents() tidak boleh mengetahui aturan-aturan ini. 
+* - Fungsi ini hanya boleh memproses data siswa dan menjalankan callback.
  */
 
 /**

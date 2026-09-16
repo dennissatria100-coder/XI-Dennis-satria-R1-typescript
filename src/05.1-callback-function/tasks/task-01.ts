@@ -1,8 +1,8 @@
 /**
- * A school system needs to send a notification to a student after an important event occurs.
- * The notification system itself should not know what kind of notification will be sent. 
- * Instead, the notification action is provided by another function.
- * For example, when a student successfully registers for a course, the system can display a registration message.
+* Sistem sekolah perlu mengirimkan pemberitahuan kepada siswa setelah suatu peristiwa penting terjadi.
+* Sistem pemberitahuan itu sendiri tidak perlu mengetahui jenis pemberitahuan apa yang akan dikirimkan.
+* Sebaliknya, tindakan pemberitahuan tersebut disediakan oleh fungsi lain.
+* Sebagai contoh, ketika seorang siswa berhasil mendaftar untuk suatu mata pelajaran, sistem dapat menampilkan pesan pendaftaran.
  */
 
 // Function registerStudent digunakan untuk melakukan proses registrasi siswa
